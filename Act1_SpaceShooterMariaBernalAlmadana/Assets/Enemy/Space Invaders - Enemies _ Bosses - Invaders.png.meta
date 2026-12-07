@@ -1,0 +1,4747 @@
+fileFormatVersion: 2
+guid: a75aaca299c3ba34a8b23dbd02f39ee1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2565572210492079512
+    second: Space Invaders - Enemies _ Bosses - Invaders_0
+  - first:
+      213: 8204289115639126785
+    second: Space Invaders - Enemies _ Bosses - Invaders_1
+  - first:
+      213: 772774213937950314
+    second: Space Invaders - Enemies _ Bosses - Invaders_2
+  - first:
+      213: 5475808685282640335
+    second: Space Invaders - Enemies _ Bosses - Invaders_3
+  - first:
+      213: -2353932855655903264
+    second: Space Invaders - Enemies _ Bosses - Invaders_4
+  - first:
+      213: 1378525593640371646
+    second: Space Invaders - Enemies _ Bosses - Invaders_5
+  - first:
+      213: 194855326349069369
+    second: Space Invaders - Enemies _ Bosses - Invaders_6
+  - first:
+      213: 5648487698056522915
+    second: Space Invaders - Enemies _ Bosses - Invaders_7
+  - first:
+      213: 8546274896254002440
+    second: Space Invaders - Enemies _ Bosses - Invaders_8
+  - first:
+      213: 2902247063770440299
+    second: Space Invaders - Enemies _ Bosses - Invaders_9
+  - first:
+      213: 554032470244775530
+    second: Space Invaders - Enemies _ Bosses - Invaders_10
+  - first:
+      213: -8191875752999355263
+    second: Space Invaders - Enemies _ Bosses - Invaders_11
+  - first:
+      213: 4420223990826632814
+    second: Space Invaders - Enemies _ Bosses - Invaders_12
+  - first:
+      213: -6261228968027351444
+    second: Space Invaders - Enemies _ Bosses - Invaders_13
+  - first:
+      213: -3008331984062009603
+    second: Space Invaders - Enemies _ Bosses - Invaders_14
+  - first:
+      213: 6848371214081715452
+    second: Space Invaders - Enemies _ Bosses - Invaders_15
+  - first:
+      213: 7994746651569454906
+    second: Space Invaders - Enemies _ Bosses - Invaders_16
+  - first:
+      213: -3863254682234658781
+    second: Space Invaders - Enemies _ Bosses - Invaders_17
+  - first:
+      213: -7172551863949772022
+    second: Space Invaders - Enemies _ Bosses - Invaders_18
+  - first:
+      213: 8688798139828550494
+    second: Space Invaders - Enemies _ Bosses - Invaders_19
+  - first:
+      213: -1613222589424971467
+    second: Space Invaders - Enemies _ Bosses - Invaders_20
+  - first:
+      213: 3151352240861776760
+    second: Space Invaders - Enemies _ Bosses - Invaders_21
+  - first:
+      213: 7213031211500058372
+    second: Space Invaders - Enemies _ Bosses - Invaders_22
+  - first:
+      213: 2020816290739776266
+    second: Space Invaders - Enemies _ Bosses - Invaders_23
+  - first:
+      213: -114754131769879598
+    second: Space Invaders - Enemies _ Bosses - Invaders_24
+  - first:
+      213: 4174444823802135565
+    second: Space Invaders - Enemies _ Bosses - Invaders_25
+  - first:
+      213: -1971356971409531195
+    second: Space Invaders - Enemies _ Bosses - Invaders_26
+  - first:
+      213: -3897430845131300832
+    second: Space Invaders - Enemies _ Bosses - Invaders_27
+  - first:
+      213: -3473973002721976784
+    second: Space Invaders - Enemies _ Bosses - Invaders_28
+  - first:
+      213: 8874862090640699881
+    second: Space Invaders - Enemies _ Bosses - Invaders_29
+  - first:
+      213: -163775028340353726
+    second: Space Invaders - Enemies _ Bosses - Invaders_30
+  - first:
+      213: -524882731592515395
+    second: Space Invaders - Enemies _ Bosses - Invaders_31
+  - first:
+      213: -2008813410924981826
+    second: Space Invaders - Enemies _ Bosses - Invaders_32
+  - first:
+      213: -4986379571687094378
+    second: Space Invaders - Enemies _ Bosses - Invaders_33
+  - first:
+      213: -3836790448698427336
+    second: Space Invaders - Enemies _ Bosses - Invaders_34
+  - first:
+      213: -9199943558312707039
+    second: Space Invaders - Enemies _ Bosses - Invaders_35
+  - first:
+      213: -4788468091822062909
+    second: Space Invaders - Enemies _ Bosses - Invaders_36
+  - first:
+      213: 4758461081587032713
+    second: Space Invaders - Enemies _ Bosses - Invaders_37
+  - first:
+      213: -4875841546931313063
+    second: Space Invaders - Enemies _ Bosses - Invaders_38
+  - first:
+      213: 4717905017097002730
+    second: Space Invaders - Enemies _ Bosses - Invaders_39
+  - first:
+      213: -3821349064857438564
+    second: Space Invaders - Enemies _ Bosses - Invaders_40
+  - first:
+      213: 2063663040656750114
+    second: Space Invaders - Enemies _ Bosses - Invaders_41
+  - first:
+      213: 3149877819281627363
+    second: Space Invaders - Enemies _ Bosses - Invaders_42
+  - first:
+      213: -5286663998674254609
+    second: Space Invaders - Enemies _ Bosses - Invaders_43
+  - first:
+      213: -5469725211592940321
+    second: Space Invaders - Enemies _ Bosses - Invaders_44
+  - first:
+      213: -1274519818211961947
+    second: Space Invaders - Enemies _ Bosses - Invaders_45
+  - first:
+      213: 5704111893305518191
+    second: Space Invaders - Enemies _ Bosses - Invaders_46
+  - first:
+      213: 2659830021331470200
+    second: Space Invaders - Enemies _ Bosses - Invaders_47
+  - first:
+      213: -1870961594961375186
+    second: Space Invaders - Enemies _ Bosses - Invaders_48
+  - first:
+      213: -745545792811730273
+    second: Space Invaders - Enemies _ Bosses - Invaders_49
+  - first:
+      213: 2084937478733757403
+    second: Space Invaders - Enemies _ Bosses - Invaders_50
+  - first:
+      213: 7527601772969875949
+    second: Space Invaders - Enemies _ Bosses - Invaders_51
+  - first:
+      213: -2497165470426700103
+    second: Space Invaders - Enemies _ Bosses - Invaders_52
+  - first:
+      213: 1389006761559610590
+    second: Space Invaders - Enemies _ Bosses - Invaders_53
+  - first:
+      213: -8910414281495012655
+    second: Space Invaders - Enemies _ Bosses - Invaders_54
+  - first:
+      213: 9135622571262021162
+    second: Space Invaders - Enemies _ Bosses - Invaders_55
+  - first:
+      213: 7300007568566987288
+    second: Space Invaders - Enemies _ Bosses - Invaders_56
+  - first:
+      213: 391112381162728208
+    second: Space Invaders - Enemies _ Bosses - Invaders_57
+  - first:
+      213: -8082365876461352126
+    second: Space Invaders - Enemies _ Bosses - Invaders_58
+  - first:
+      213: -7236396889545909154
+    second: Space Invaders - Enemies _ Bosses - Invaders_59
+  - first:
+      213: -5203821652967027918
+    second: Space Invaders - Enemies _ Bosses - Invaders_60
+  - first:
+      213: 8439041706075497916
+    second: Space Invaders - Enemies _ Bosses - Invaders_61
+  - first:
+      213: 931743430223360984
+    second: Space Invaders - Enemies _ Bosses - Invaders_62
+  - first:
+      213: 637214035964035902
+    second: Space Invaders - Enemies _ Bosses - Invaders_63
+  - first:
+      213: 1553351816233999137
+    second: Space Invaders - Enemies _ Bosses - Invaders_64
+  - first:
+      213: 3826024323403537743
+    second: Space Invaders - Enemies _ Bosses - Invaders_65
+  - first:
+      213: -5860444986617325217
+    second: Space Invaders - Enemies _ Bosses - Invaders_66
+  - first:
+      213: -7431176038455516069
+    second: Space Invaders - Enemies _ Bosses - Invaders_67
+  - first:
+      213: -5566378365723805685
+    second: Space Invaders - Enemies _ Bosses - Invaders_68
+  - first:
+      213: 6769154945272757851
+    second: Space Invaders - Enemies _ Bosses - Invaders_69
+  - first:
+      213: -4548898877535568147
+    second: Space Invaders - Enemies _ Bosses - Invaders_70
+  - first:
+      213: 1286105964506002204
+    second: Space Invaders - Enemies _ Bosses - Invaders_71
+  - first:
+      213: 7087708707189151987
+    second: Space Invaders - Enemies _ Bosses - Invaders_72
+  - first:
+      213: -6463723353294500387
+    second: Space Invaders - Enemies _ Bosses - Invaders_73
+  - first:
+      213: 3972724860016953937
+    second: Space Invaders - Enemies _ Bosses - Invaders_74
+  - first:
+      213: 341610484011261218
+    second: Space Invaders - Enemies _ Bosses - Invaders_75
+  - first:
+      213: -7210403789504853226
+    second: Space Invaders - Enemies _ Bosses - Invaders_76
+  - first:
+      213: -8882802894517640424
+    second: Space Invaders - Enemies _ Bosses - Invaders_77
+  - first:
+      213: -325849325893041780
+    second: Space Invaders - Enemies _ Bosses - Invaders_78
+  - first:
+      213: 3943409274523566867
+    second: Space Invaders - Enemies _ Bosses - Invaders_79
+  - first:
+      213: 5185144550850591724
+    second: Space Invaders - Enemies _ Bosses - Invaders_80
+  - first:
+      213: 4575807525763074534
+    second: Space Invaders - Enemies _ Bosses - Invaders_81
+  - first:
+      213: 2285858014205105708
+    second: Space Invaders - Enemies _ Bosses - Invaders_82
+  - first:
+      213: -131010959190925081
+    second: Space Invaders - Enemies _ Bosses - Invaders_83
+  - first:
+      213: -5177663214755810819
+    second: Space Invaders - Enemies _ Bosses - Invaders_84
+  - first:
+      213: -3982429281803155212
+    second: Space Invaders - Enemies _ Bosses - Invaders_85
+  - first:
+      213: 1612008185437248708
+    second: Space Invaders - Enemies _ Bosses - Invaders_86
+  - first:
+      213: 9104930512606947203
+    second: Space Invaders - Enemies _ Bosses - Invaders_87
+  - first:
+      213: 1949612961525640768
+    second: Space Invaders - Enemies _ Bosses - Invaders_88
+  - first:
+      213: 1697675083787714701
+    second: Space Invaders - Enemies _ Bosses - Invaders_89
+  - first:
+      213: 3529126503842065641
+    second: Space Invaders - Enemies _ Bosses - Invaders_90
+  - first:
+      213: 4750458449372704426
+    second: Space Invaders - Enemies _ Bosses - Invaders_91
+  - first:
+      213: 5363164238364819262
+    second: Space Invaders - Enemies _ Bosses - Invaders_92
+  - first:
+      213: 5690655914836675208
+    second: Space Invaders - Enemies _ Bosses - Invaders_93
+  - first:
+      213: -5674133999899701461
+    second: Space Invaders - Enemies _ Bosses - Invaders_94
+  - first:
+      213: 7566734387310932542
+    second: Space Invaders - Enemies _ Bosses - Invaders_95
+  - first:
+      213: -2774535411426693812
+    second: Space Invaders - Enemies _ Bosses - Invaders_96
+  - first:
+      213: 8576964412279703393
+    second: Space Invaders - Enemies _ Bosses - Invaders_97
+  - first:
+      213: -3887755332979727860
+    second: Space Invaders - Enemies _ Bosses - Invaders_98
+  - first:
+      213: -5647177078911217471
+    second: Space Invaders - Enemies _ Bosses - Invaders_99
+  - first:
+      213: -5968675428335215093
+    second: Space Invaders - Enemies _ Bosses - Invaders_100
+  - first:
+      213: 6055232992515618361
+    second: Space Invaders - Enemies _ Bosses - Invaders_101
+  - first:
+      213: -4491294027183388446
+    second: Space Invaders - Enemies _ Bosses - Invaders_102
+  - first:
+      213: 5697779487786695737
+    second: Space Invaders - Enemies _ Bosses - Invaders_103
+  - first:
+      213: 7560418526901679271
+    second: Space Invaders - Enemies _ Bosses - Invaders_104
+  - first:
+      213: -9073196773821969209
+    second: Space Invaders - Enemies _ Bosses - Invaders_105
+  - first:
+      213: 765267520574739079
+    second: Space Invaders - Enemies _ Bosses - Invaders_106
+  - first:
+      213: 4618538767405282481
+    second: Space Invaders - Enemies _ Bosses - Invaders_107
+  - first:
+      213: -4420316149817685630
+    second: Space Invaders - Enemies _ Bosses - Invaders_108
+  - first:
+      213: 4124597142672184509
+    second: Space Invaders - Enemies _ Bosses - Invaders_109
+  - first:
+      213: -3288517135909306345
+    second: Space Invaders - Enemies _ Bosses - Invaders_110
+  - first:
+      213: 8804553596000859281
+    second: Space Invaders - Enemies _ Bosses - Invaders_111
+  - first:
+      213: 1627842960759504848
+    second: Space Invaders - Enemies _ Bosses - Invaders_112
+  - first:
+      213: -3334457808646017041
+    second: Space Invaders - Enemies _ Bosses - Invaders_113
+  - first:
+      213: -5675221500052070294
+    second: Space Invaders - Enemies _ Bosses - Invaders_114
+  - first:
+      213: 4159539733240516647
+    second: Space Invaders - Enemies _ Bosses - Invaders_115
+  - first:
+      213: -3441622256558235603
+    second: Space Invaders - Enemies _ Bosses - Invaders_116
+  - first:
+      213: -7747212141257648978
+    second: Space Invaders - Enemies _ Bosses - Invaders_117
+  - first:
+      213: 6032337219081799787
+    second: Space Invaders - Enemies _ Bosses - Invaders_118
+  - first:
+      213: 5176966321315513161
+    second: Space Invaders - Enemies _ Bosses - Invaders_119
+  - first:
+      213: -5758704406074088627
+    second: Space Invaders - Enemies _ Bosses - Invaders_120
+  - first:
+      213: -5063048792148339305
+    second: Space Invaders - Enemies _ Bosses - Invaders_121
+  - first:
+      213: 6701779516744134161
+    second: Space Invaders - Enemies _ Bosses - Invaders_122
+  - first:
+      213: -5831672568767936640
+    second: Space Invaders - Enemies _ Bosses - Invaders_123
+  - first:
+      213: 1323493356394836801
+    second: Space Invaders - Enemies _ Bosses - Invaders_124
+  - first:
+      213: -8941349169705275649
+    second: Space Invaders - Enemies _ Bosses - Invaders_125
+  - first:
+      213: -6612370154224790670
+    second: Space Invaders - Enemies _ Bosses - Invaders_126
+  - first:
+      213: -1633982976210869682
+    second: Space Invaders - Enemies _ Bosses - Invaders_127
+  - first:
+      213: 8759979655552341012
+    second: Space Invaders - Enemies _ Bosses - Invaders_128
+  - first:
+      213: 9170904584087809177
+    second: Space Invaders - Enemies _ Bosses - Invaders_129
+  - first:
+      213: -2239808515213088975
+    second: Space Invaders - Enemies _ Bosses - Invaders_130
+  - first:
+      213: 740237399999330990
+    second: Space Invaders - Enemies _ Bosses - Invaders_131
+  - first:
+      213: -585247721214706204
+    second: Space Invaders - Enemies _ Bosses - Invaders_132
+  - first:
+      213: 7723013108344085693
+    second: Space Invaders - Enemies _ Bosses - Invaders_133
+  - first:
+      213: -876429677512889115
+    second: Space Invaders - Enemies _ Bosses - Invaders_134
+  - first:
+      213: 6620856851430838073
+    second: Space Invaders - Enemies _ Bosses - Invaders_135
+  - first:
+      213: -2126803490408945413
+    second: Space Invaders - Enemies _ Bosses - Invaders_136
+  - first:
+      213: 6861622394226897158
+    second: Space Invaders - Enemies _ Bosses - Invaders_137
+  - first:
+      213: -7829701818135156088
+    second: Space Invaders - Enemies _ Bosses - Invaders_138
+  - first:
+      213: 5326426105401347262
+    second: Space Invaders - Enemies _ Bosses - Invaders_139
+  - first:
+      213: -6120765216803888177
+    second: Space Invaders - Enemies _ Bosses - Invaders_140
+  - first:
+      213: 6866306541683496955
+    second: Space Invaders - Enemies _ Bosses - Invaders_141
+  - first:
+      213: 3917016520407182792
+    second: Space Invaders - Enemies _ Bosses - Invaders_142
+  - first:
+      213: -6898784891841978617
+    second: Space Invaders - Enemies _ Bosses - Invaders_143
+  - first:
+      213: -8632138692735995510
+    second: Space Invaders - Enemies _ Bosses - Invaders_144
+  - first:
+      213: -511330633069673597
+    second: Space Invaders - Enemies _ Bosses - Invaders_145
+  - first:
+      213: -3740487036979026995
+    second: Space Invaders - Enemies _ Bosses - Invaders_146
+  - first:
+      213: -2855660462753509684
+    second: Space Invaders - Enemies _ Bosses - Invaders_147
+  - first:
+      213: 4101691817885984417
+    second: Space Invaders - Enemies _ Bosses - Invaders_148
+  - first:
+      213: 5123797201031349490
+    second: Space Invaders - Enemies _ Bosses - Invaders_149
+  - first:
+      213: -1562158051495442932
+    second: Space Invaders - Enemies _ Bosses - Invaders_150
+  - first:
+      213: 7864456456279201795
+    second: Space Invaders - Enemies _ Bosses - Invaders_151
+  - first:
+      213: 2619108489016590128
+    second: Space Invaders - Enemies _ Bosses - Invaders_152
+  - first:
+      213: -6714448482928006216
+    second: Space Invaders - Enemies _ Bosses - Invaders_153
+  - first:
+      213: -6884440140157990732
+    second: Space Invaders - Enemies _ Bosses - Invaders_154
+  - first:
+      213: -1187851808174371282
+    second: Space Invaders - Enemies _ Bosses - Invaders_155
+  - first:
+      213: 55487144217220294
+    second: Space Invaders - Enemies _ Bosses - Invaders_156
+  - first:
+      213: -7856715681148140430
+    second: Space Invaders - Enemies _ Bosses - Invaders_157
+  - first:
+      213: -4741165178247766752
+    second: Space Invaders - Enemies _ Bosses - Invaders_158
+  - first:
+      213: -958857045024704297
+    second: Space Invaders - Enemies _ Bosses - Invaders_159
+  - first:
+      213: 1017588180067468199
+    second: Space Invaders - Enemies _ Bosses - Invaders_160
+  - first:
+      213: 5456340873794234942
+    second: Space Invaders - Enemies _ Bosses - Invaders_161
+  - first:
+      213: 6704479701944036783
+    second: Space Invaders - Enemies _ Bosses - Invaders_162
+  - first:
+      213: 1044496816504917604
+    second: Space Invaders - Enemies _ Bosses - Invaders_163
+  - first:
+      213: -6963796924317216494
+    second: Space Invaders - Enemies _ Bosses - Invaders_164
+  - first:
+      213: -4134872688612179144
+    second: Space Invaders - Enemies _ Bosses - Invaders_165
+  - first:
+      213: 5142990715501230505
+    second: Space Invaders - Enemies _ Bosses - Invaders_166
+  - first:
+      213: -8068828019088859229
+    second: Space Invaders - Enemies _ Bosses - Invaders_167
+  - first:
+      213: -370833901389933192
+    second: Space Invaders - Enemies _ Bosses - Invaders_168
+  - first:
+      213: -1359879220663408034
+    second: Space Invaders - Enemies _ Bosses - Invaders_169
+  - first:
+      213: -432144799019060296
+    second: Space Invaders - Enemies _ Bosses - Invaders_170
+  - first:
+      213: 5333362607572842605
+    second: Space Invaders - Enemies _ Bosses - Invaders_171
+  - first:
+      213: 5203284350428900185
+    second: Space Invaders - Enemies _ Bosses - Invaders_172
+  - first:
+      213: -2151089320540819858
+    second: Space Invaders - Enemies _ Bosses - Invaders_173
+  - first:
+      213: 1028274696317490611
+    second: Space Invaders - Enemies _ Bosses - Invaders_174
+  - first:
+      213: -8981432011567674696
+    second: Space Invaders - Enemies _ Bosses - Invaders_175
+  - first:
+      213: -5030414931517900356
+    second: Space Invaders - Enemies _ Bosses - Invaders_176
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 25
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 578
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d7efb155eba9320800000000000000
+      internalID: 2565572210492079512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_1
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 577
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b16448b7d7bd170800000000000000
+      internalID: 8204289115639126785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_2
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 577
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6e6a51ad0279ba00800000000000000
+      internalID: 772774213937950314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_3
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 559
+        width: 14
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc14548bcfafdfb40800000000000000
+      internalID: 5475808685282640335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_4
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 562
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef42891a86255fd0800000000000000
+      internalID: -2353932855655903264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_5
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 562
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb508b249b1812310800000000000000
+      internalID: 1378525593640371646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_6
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 562
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93c01ad03e344b200800000000000000
+      internalID: 194855326349069369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_7
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 559
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aca2d862a5736e40800000000000000
+      internalID: 5648487698056522915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_8
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 545
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 805ee00fcb77a9670800000000000000
+      internalID: 8546274896254002440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_9
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 545
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b622576e35ad64820800000000000000
+      internalID: 2902247063770440299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_10
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 545
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a66d8f6a89150b700800000000000000
+      internalID: 554032470244775530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_11
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 543
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18c7652b76c905e80800000000000000
+      internalID: -8191875752999355263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_12
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 543
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6681e0ec4ac75d30800000000000000
+      internalID: 4420223990826632814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_13
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 543
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c66185f4d65ab19a0800000000000000
+      internalID: -6261228968027351444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_14
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 543
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfea983dff14046d0800000000000000
+      internalID: -3008331984062009603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_15
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 528
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfce951c55d4a0f50800000000000000
+      internalID: 6848371214081715452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_16
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 528
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f7a0cb8bb03fe60800000000000000
+      internalID: 7994746651569454906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_17
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 528
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 320e98cb556f26ac0800000000000000
+      internalID: -3863254682234658781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_18
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 512
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0b3530e41af57c90800000000000000
+      internalID: -7172551863949772022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_19
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 512
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5b3e897fdfc49870800000000000000
+      internalID: 8688798139828550494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_20
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 512
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53150b52a9eac99e0800000000000000
+      internalID: -1613222589424971467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_21
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 496
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b82be9a2adbbb20800000000000000
+      internalID: 3151352240861776760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_22
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 483
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 407344baba5d91460800000000000000
+      internalID: 7213031211500058372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_23
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 496
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0beddda5b16b0c10800000000000000
+      internalID: 2020816290739776266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_24
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 481
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d31953a9bf486ef0800000000000000
+      internalID: -114754131769879598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_25
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 496
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d04c139337b9ee930800000000000000
+      internalID: 4174444823802135565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_26
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 479
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce15a9774554a4e0800000000000000
+      internalID: -1971356971409531195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_27
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 481
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0206c4bbb4b89e9c0800000000000000
+      internalID: -3897430845131300832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_28
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 480
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03e957db5f7f9cfc0800000000000000
+      internalID: -3473973002721976784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_29
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 479
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e13837ec08d92b70800000000000000
+      internalID: 8874862090640699881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_30
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 463
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24591bcba772abdf0800000000000000
+      internalID: -163775028340353726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_31
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 464
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db001b2cfed37b8f0800000000000000
+      internalID: -524882731592515395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_32
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 464
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb196cd88d24f14e0800000000000000
+      internalID: -2008813410924981826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_33
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 449
+        width: 14
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6978352d232dccab0800000000000000
+      internalID: -4986379571687094378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_34
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 455
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 838f7b34a6bf0cac0800000000000000
+      internalID: -3836790448698427336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_35
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 464
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12cb02db31c335080800000000000000
+      internalID: -9199943558312707039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_36
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 471
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c247a014a1fb8db0800000000000000
+      internalID: -4788468091822062909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_37
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 448
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 982248d6423790240800000000000000
+      internalID: 4758461081587032713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_38
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 448
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 956611642f7855cb0800000000000000
+      internalID: -4875841546931313063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_39
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 431
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee9914dd9d597140800000000000000
+      internalID: 4717905017097002730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_40
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 447
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c96b66a9547d7fac0800000000000000
+      internalID: -3821349064857438564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_41
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 447
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 226b27a0a9a93ac10800000000000000
+      internalID: 2063663040656750114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_42
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 434
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e8d928103d96bb20800000000000000
+      internalID: 3149877819281627363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_43
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 434
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe4cc286a1ff1a6b0800000000000000
+      internalID: -5286663998674254609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_44
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 433
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd4210066e1a714b0800000000000000
+      internalID: -5469725211592940321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 417
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a3d7406afeff4ee0800000000000000
+      internalID: -1274519818211961947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_46
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 416
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f686e879b83192f40800000000000000
+      internalID: 5704111893305518191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_47
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 418
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 877c160ef4d99e420800000000000000
+      internalID: 2659830021331470200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_48
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 415
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e20dde797520906e0800000000000000
+      internalID: -1870961594961375186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_49
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 417
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9a7baf2d0a47a5f0800000000000000
+      internalID: -745545792811730273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_50
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 416
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdbf2d6279f2fec10800000000000000
+      internalID: 2084937478733757403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_51
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 418
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de95878fde9677860800000000000000
+      internalID: 7527601772969875949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_52
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 415
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b668d53c39485dd0800000000000000
+      internalID: -2497165470426700103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_53
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 415
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed450655a4eb64310800000000000000
+      internalID: 1389006761559610590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_54
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 415
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1da1ced9b69d75480800000000000000
+      internalID: -8910414281495012655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_55
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 415
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2e0d12735048ce70800000000000000
+      internalID: 9135622571262021162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 400
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a291ed436de4560800000000000000
+      internalID: 7300007568566987288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_57
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 401
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01b267273a28d6500800000000000000
+      internalID: 391112381162728208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_58
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 399
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24b48ccbe0ba5df80800000000000000
+      internalID: -8082365876461352126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_59
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 399
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5cdfd87e57239b90800000000000000
+      internalID: -7236396889545909154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_60
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 385
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23b0a6417cf48c7b0800000000000000
+      internalID: -5203821652967027918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_61
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 385
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb5265f38bf7d1570800000000000000
+      internalID: 8439041706075497916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_62
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 385
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d3744496b73eec00800000000000000
+      internalID: 931743430223360984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_63
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 367
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3387832ac6d7d800800000000000000
+      internalID: 637214035964035902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_64
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 385
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12bd5d13f3d9e8510800000000000000
+      internalID: 1553351816233999137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_65
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 385
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4dd87ad9d4c81530800000000000000
+      internalID: 3826024323403537743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_66
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 368
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5994faa5548baea0800000000000000
+      internalID: -5860444986617325217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_67
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 369
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b54e67cd3c82fd890800000000000000
+      internalID: -7431176038455516069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_68
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 368
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b08fc994e5040c2b0800000000000000
+      internalID: -5566378365723805685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_69
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 367
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ebf86ee8ed0fd50800000000000000
+      internalID: 6769154945272757851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_70
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 367
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deeb15d62901fd0c0800000000000000
+      internalID: -4548898877535568147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_71
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 353
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1334e58f8a29d110800000000000000
+      internalID: 1286105964506002204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_72
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 336
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f8d37354899c5260800000000000000
+      internalID: 7087708707189151987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_73
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 353
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddd0c704bdd3c46a0800000000000000
+      internalID: -6463723353294500387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_74
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 353
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a8ca73634f12730800000000000000
+      internalID: 3972724860016953937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_75
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 338
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22d5a0fdce4adb400800000000000000
+      internalID: 341610484011261218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_76
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 353
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61bce6fa4ff7feb90800000000000000
+      internalID: -7210403789504853226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_77
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 338
+        width: 16
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813e67e94d1f9b480800000000000000
+      internalID: -8882802894517640424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_78
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 351
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8148d7b3c95a7bf0800000000000000
+      internalID: -325849325893041780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_79
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 336
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31345f397ddc9b630800000000000000
+      internalID: 3943409274523566867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_80
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 327
+        width: 145
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb70863f7555f740800000000000000
+      internalID: 5185144550850591724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_81
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 336
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e9caa573b8808f30800000000000000
+      internalID: 4575807525763074534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_82
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 336
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c26dcafb0cff8bf10800000000000000
+      internalID: 2285858014205105708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_83
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 336
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e0edbb0a3e8e2ef0800000000000000
+      internalID: -131010959190925081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_84
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 311
+        width: 73
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df17fd51dbe3528b0800000000000000
+      internalID: -5177663214755810819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_85
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 311
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f842030ba19bb8c0800000000000000
+      internalID: -3982429281803155212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_86
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 311
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc520467e00f5610800000000000000
+      internalID: 1612008185437248708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_87
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 311
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3876d8caf063b5e70800000000000000
+      internalID: 9104930512606947203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_88
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 295
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04eab35b8aa6e0b10800000000000000
+      internalID: 1949612961525640768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_89
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 295
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d80c2397e7a5f8710800000000000000
+      internalID: 1697675083787714701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_90
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 295
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec2cec6bd9f9f030800000000000000
+      internalID: 3529126503842065641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_91
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 279
+        width: 145
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaeec1b6ac40de140800000000000000
+      internalID: 4750458449372704426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_92
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 263
+        width: 73
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f30d3a579cd6a40800000000000000
+      internalID: 5363164238364819262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_93
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 263
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ac0d6776549fe40800000000000000
+      internalID: 5690655914836675208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_94
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 263
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f0300a03d6141b0800000000000000
+      internalID: -5674133999899701461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_95
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 263
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e32b661c5d0720960800000000000000
+      internalID: 7566734387310932542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_96
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 247
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d6b215ebede79d0800000000000000
+      internalID: -2774535411426693812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_97
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 247
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1674915b0bf770770800000000000000
+      internalID: 8576964412279703393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_98
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 247
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c02ec147f1beb0ac0800000000000000
+      internalID: -3887755332979727860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_99
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 231
+        width: 145
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c0d4c3ed5231a1b0800000000000000
+      internalID: -5647177078911217471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_100
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 215
+        width: 73
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0e1a7242510b2da0800000000000000
+      internalID: -5968675428335215093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_101
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 215
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9367e1f1352880450800000000000000
+      internalID: 6055232992515618361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_102
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 215
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e886efc0e7bba1c0800000000000000
+      internalID: -4491294027183388446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_103
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 215
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93c780a8144921f40800000000000000
+      internalID: 5697779487786695737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_104
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 199
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a4b149e7900ce860800000000000000
+      internalID: 7560418526901679271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_105
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 199
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cc0f172b97851280800000000000000
+      internalID: -9073196773821969209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_106
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 199
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 782500261c6ce9a00800000000000000
+      internalID: 765267520574739079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_107
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 183
+        width: 145
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b4ff84f988581040800000000000000
+      internalID: 4618538767405282481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_108
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 167
+        width: 73
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 289c13fa1e1e7a2c0800000000000000
+      internalID: -4420316149817685630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_109
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 167
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db4119a8f338d3930800000000000000
+      internalID: 4124597142672184509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_110
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 167
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71047549617dc52d0800000000000000
+      internalID: -3288517135909306345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_111
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 167
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 194f487d8de003a70800000000000000
+      internalID: 8804553596000859281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_112
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 151
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dfb0325c82479610800000000000000
+      internalID: 1627842960759504848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_113
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 151
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fef602d2a40a9b1d0800000000000000
+      internalID: -3334457808646017041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_114
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 151
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a60acb34d109d31b0800000000000000
+      internalID: -5675221500052070294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_115
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 135
+        width: 145
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7209ce46957a9b930800000000000000
+      internalID: 4159539733240516647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_116
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 119
+        width: 73
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d20a4cacac6ec30d0800000000000000
+      internalID: -3441622256558235603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_117
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 119
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea49eb0aa9f5c7490800000000000000
+      internalID: -7747212141257648978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_118
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 119
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b680db47dba27b350800000000000000
+      internalID: 6032337219081799787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_119
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 119
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9430c24c07748d740800000000000000
+      internalID: 5176966321315513161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_120
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 103
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d432a758ad8f410b0800000000000000
+      internalID: -5758704406074088627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_121
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 103
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 795178fd2ff6cb9b0800000000000000
+      internalID: -5063048792148339305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_122
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 103
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11ee58286f0810d50800000000000000
+      internalID: 6701779516744134161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_123
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 80
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 087823c32bcb11fa0800000000000000
+      internalID: -5831672568767936640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_124
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 79
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 143f08a023efd5210800000000000000
+      internalID: 1323493356394836801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_125
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 81
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffeabfead42f9e380800000000000000
+      internalID: -8941349169705275649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_126
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 80
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 273590ae0642c34a0800000000000000
+      internalID: -6612370154224790670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_127
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 82
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e426aede32de259e0800000000000000
+      internalID: -1633982976210869682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_128
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 87
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41498d89513b19970800000000000000
+      internalID: 8759979655552341012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_129
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 87
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99c2e833129954f70800000000000000
+      internalID: 9170904584087809177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_130
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 87
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13724ddb50a9ae0e0800000000000000
+      internalID: -2239808515213088975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_131
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 64
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa3b6c4ef9d54a00800000000000000
+      internalID: 740237399999330990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_132
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 63
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4edf36f5c48c0e7f0800000000000000
+      internalID: -585247721214706204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_133
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 65
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbcd886f087ad2b60800000000000000
+      internalID: 7723013108344085693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_134
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 64
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eceb311adb46d3f0800000000000000
+      internalID: -876429677512889115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_135
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 66
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93f0f324a3202eb50800000000000000
+      internalID: 6620856851430838073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_136
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 50
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf82d176e731c72e0800000000000000
+      internalID: -2126803490408945413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_137
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 72
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60172ce8631693f50800000000000000
+      internalID: 6861622394226897158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_138
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 71
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ae2d01eaf475390800000000000000
+      internalID: -7829701818135156088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_139
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 71
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc80de72544be940800000000000000
+      internalID: 5326426105401347262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_140
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 71
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc366dae67cae0ba0800000000000000
+      internalID: -6120765216803888177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_141
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 48
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf75cff9b650a4f50800000000000000
+      internalID: 6866306541683496955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_142
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 47
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cde436a5c90c5630800000000000000
+      internalID: 3917016520407182792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_143
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 49
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70f5de331b79240a0800000000000000
+      internalID: -6898784891841978617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_144
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 48
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a81f09f089b743880800000000000000
+      internalID: -8632138692735995510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_145
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 56
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3834b159f7367e8f0800000000000000
+      internalID: -511330633069673597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_146
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 55
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc369e99bde171cc0800000000000000
+      internalID: -3740487036979026995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_147
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 55
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cce037660f7ae58d0800000000000000
+      internalID: -2855660462753509684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_148
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 55
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a668370af22ce830800000000000000
+      internalID: 4101691817885984417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_149
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 32
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f44d9448626b1740800000000000000
+      internalID: 5123797201031349490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_150
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 31
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0609916789125ae0800000000000000
+      internalID: -1562158051495442932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_151
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 33
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3089c04ba79242d60800000000000000
+      internalID: 7864456456279201795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_152
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 32
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03f3b0c4b41f85420800000000000000
+      internalID: 2619108489016590128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_153
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 34
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bb6a60fdac71d2a0800000000000000
+      internalID: -6714448482928006216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_154
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 18
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b84178fa2e8570a0800000000000000
+      internalID: -6884440140157990732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_155
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 40
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2e06ffe217e38fe0800000000000000
+      internalID: -1187851808174371282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_156
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 39
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c41ba0834125c000800000000000000
+      internalID: 55487144217220294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_157
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 39
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2748ce3f6b657f290800000000000000
+      internalID: -7856715681148140430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_158
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 39
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02d1711e36ff33eb0800000000000000
+      internalID: -4741165178247766752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_159
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 16
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d8fbe8099471b2f0800000000000000
+      internalID: -958857045024704297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_160
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 15
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a3ce80fe033f1e00800000000000000
+      internalID: 1017588180067468199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_161
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 17
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3a23f3ad11d8bb40800000000000000
+      internalID: 5456340873794234942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_162
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 16
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fade03e54c81b0d50800000000000000
+      internalID: 6704479701944036783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_163
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 24
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e4dc4125cce7e00800000000000000
+      internalID: 1044496816504917604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_164
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 23
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2115d16d79f9b5f90800000000000000
+      internalID: -6963796924317216494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_165
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 23
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8338ecb723bfd96c0800000000000000
+      internalID: -4134872688612179144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_166
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 23
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a935989ec29f5740800000000000000
+      internalID: 5142990715501230505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_167
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 0
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af5d78caa3c50090800000000000000
+      internalID: -8068828019088859229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_168
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 0
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8751bfc08888adaf0800000000000000
+      internalID: -370833901389933192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_169
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 1
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a2ce2cd0db02de0800000000000000
+      internalID: -1359879220663408034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_170
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 0
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b3bfea4896b00af0800000000000000
+      internalID: -432144799019060296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_171
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 2
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d68fab2c809e30a40800000000000000
+      internalID: 5333362607572842605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_172
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 0
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95be9ac6c87c53840800000000000000
+      internalID: 5203284350428900185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_173
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 8
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e2701f8abc522e0800000000000000
+      internalID: -2151089320540819858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_174
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 7
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b5d685636a254e00800000000000000
+      internalID: 1028274696317490611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_175
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 7
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bacf20db2b8b5380800000000000000
+      internalID: -8981432011567674696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Space Invaders - Enemies _ Bosses - Invaders_176
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 7
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb9fd06a540603ab0800000000000000
+      internalID: -5030414931517900356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Space Invaders - Enemies _ Bosses - Invaders_0: 2565572210492079512
+      Space Invaders - Enemies _ Bosses - Invaders_1: 8204289115639126785
+      Space Invaders - Enemies _ Bosses - Invaders_10: 554032470244775530
+      Space Invaders - Enemies _ Bosses - Invaders_100: -5968675428335215093
+      Space Invaders - Enemies _ Bosses - Invaders_101: 6055232992515618361
+      Space Invaders - Enemies _ Bosses - Invaders_102: -4491294027183388446
+      Space Invaders - Enemies _ Bosses - Invaders_103: 5697779487786695737
+      Space Invaders - Enemies _ Bosses - Invaders_104: 7560418526901679271
+      Space Invaders - Enemies _ Bosses - Invaders_105: -9073196773821969209
+      Space Invaders - Enemies _ Bosses - Invaders_106: 765267520574739079
+      Space Invaders - Enemies _ Bosses - Invaders_107: 4618538767405282481
+      Space Invaders - Enemies _ Bosses - Invaders_108: -4420316149817685630
+      Space Invaders - Enemies _ Bosses - Invaders_109: 4124597142672184509
+      Space Invaders - Enemies _ Bosses - Invaders_11: -8191875752999355263
+      Space Invaders - Enemies _ Bosses - Invaders_110: -3288517135909306345
+      Space Invaders - Enemies _ Bosses - Invaders_111: 8804553596000859281
+      Space Invaders - Enemies _ Bosses - Invaders_112: 1627842960759504848
+      Space Invaders - Enemies _ Bosses - Invaders_113: -3334457808646017041
+      Space Invaders - Enemies _ Bosses - Invaders_114: -5675221500052070294
+      Space Invaders - Enemies _ Bosses - Invaders_115: 4159539733240516647
+      Space Invaders - Enemies _ Bosses - Invaders_116: -3441622256558235603
+      Space Invaders - Enemies _ Bosses - Invaders_117: -7747212141257648978
+      Space Invaders - Enemies _ Bosses - Invaders_118: 6032337219081799787
+      Space Invaders - Enemies _ Bosses - Invaders_119: 5176966321315513161
+      Space Invaders - Enemies _ Bosses - Invaders_12: 4420223990826632814
+      Space Invaders - Enemies _ Bosses - Invaders_120: -5758704406074088627
+      Space Invaders - Enemies _ Bosses - Invaders_121: -5063048792148339305
+      Space Invaders - Enemies _ Bosses - Invaders_122: 6701779516744134161
+      Space Invaders - Enemies _ Bosses - Invaders_123: -5831672568767936640
+      Space Invaders - Enemies _ Bosses - Invaders_124: 1323493356394836801
+      Space Invaders - Enemies _ Bosses - Invaders_125: -8941349169705275649
+      Space Invaders - Enemies _ Bosses - Invaders_126: -6612370154224790670
+      Space Invaders - Enemies _ Bosses - Invaders_127: -1633982976210869682
+      Space Invaders - Enemies _ Bosses - Invaders_128: 8759979655552341012
+      Space Invaders - Enemies _ Bosses - Invaders_129: 9170904584087809177
+      Space Invaders - Enemies _ Bosses - Invaders_13: -6261228968027351444
+      Space Invaders - Enemies _ Bosses - Invaders_130: -2239808515213088975
+      Space Invaders - Enemies _ Bosses - Invaders_131: 740237399999330990
+      Space Invaders - Enemies _ Bosses - Invaders_132: -585247721214706204
+      Space Invaders - Enemies _ Bosses - Invaders_133: 7723013108344085693
+      Space Invaders - Enemies _ Bosses - Invaders_134: -876429677512889115
+      Space Invaders - Enemies _ Bosses - Invaders_135: 6620856851430838073
+      Space Invaders - Enemies _ Bosses - Invaders_136: -2126803490408945413
+      Space Invaders - Enemies _ Bosses - Invaders_137: 6861622394226897158
+      Space Invaders - Enemies _ Bosses - Invaders_138: -7829701818135156088
+      Space Invaders - Enemies _ Bosses - Invaders_139: 5326426105401347262
+      Space Invaders - Enemies _ Bosses - Invaders_14: -3008331984062009603
+      Space Invaders - Enemies _ Bosses - Invaders_140: -6120765216803888177
+      Space Invaders - Enemies _ Bosses - Invaders_141: 6866306541683496955
+      Space Invaders - Enemies _ Bosses - Invaders_142: 3917016520407182792
+      Space Invaders - Enemies _ Bosses - Invaders_143: -6898784891841978617
+      Space Invaders - Enemies _ Bosses - Invaders_144: -8632138692735995510
+      Space Invaders - Enemies _ Bosses - Invaders_145: -511330633069673597
+      Space Invaders - Enemies _ Bosses - Invaders_146: -3740487036979026995
+      Space Invaders - Enemies _ Bosses - Invaders_147: -2855660462753509684
+      Space Invaders - Enemies _ Bosses - Invaders_148: 4101691817885984417
+      Space Invaders - Enemies _ Bosses - Invaders_149: 5123797201031349490
+      Space Invaders - Enemies _ Bosses - Invaders_15: 6848371214081715452
+      Space Invaders - Enemies _ Bosses - Invaders_150: -1562158051495442932
+      Space Invaders - Enemies _ Bosses - Invaders_151: 7864456456279201795
+      Space Invaders - Enemies _ Bosses - Invaders_152: 2619108489016590128
+      Space Invaders - Enemies _ Bosses - Invaders_153: -6714448482928006216
+      Space Invaders - Enemies _ Bosses - Invaders_154: -6884440140157990732
+      Space Invaders - Enemies _ Bosses - Invaders_155: -1187851808174371282
+      Space Invaders - Enemies _ Bosses - Invaders_156: 55487144217220294
+      Space Invaders - Enemies _ Bosses - Invaders_157: -7856715681148140430
+      Space Invaders - Enemies _ Bosses - Invaders_158: -4741165178247766752
+      Space Invaders - Enemies _ Bosses - Invaders_159: -958857045024704297
+      Space Invaders - Enemies _ Bosses - Invaders_16: 7994746651569454906
+      Space Invaders - Enemies _ Bosses - Invaders_160: 1017588180067468199
+      Space Invaders - Enemies _ Bosses - Invaders_161: 5456340873794234942
+      Space Invaders - Enemies _ Bosses - Invaders_162: 6704479701944036783
+      Space Invaders - Enemies _ Bosses - Invaders_163: 1044496816504917604
+      Space Invaders - Enemies _ Bosses - Invaders_164: -6963796924317216494
+      Space Invaders - Enemies _ Bosses - Invaders_165: -4134872688612179144
+      Space Invaders - Enemies _ Bosses - Invaders_166: 5142990715501230505
+      Space Invaders - Enemies _ Bosses - Invaders_167: -8068828019088859229
+      Space Invaders - Enemies _ Bosses - Invaders_168: -370833901389933192
+      Space Invaders - Enemies _ Bosses - Invaders_169: -1359879220663408034
+      Space Invaders - Enemies _ Bosses - Invaders_17: -3863254682234658781
+      Space Invaders - Enemies _ Bosses - Invaders_170: -432144799019060296
+      Space Invaders - Enemies _ Bosses - Invaders_171: 5333362607572842605
+      Space Invaders - Enemies _ Bosses - Invaders_172: 5203284350428900185
+      Space Invaders - Enemies _ Bosses - Invaders_173: -2151089320540819858
+      Space Invaders - Enemies _ Bosses - Invaders_174: 1028274696317490611
+      Space Invaders - Enemies _ Bosses - Invaders_175: -8981432011567674696
+      Space Invaders - Enemies _ Bosses - Invaders_176: -5030414931517900356
+      Space Invaders - Enemies _ Bosses - Invaders_18: -7172551863949772022
+      Space Invaders - Enemies _ Bosses - Invaders_19: 8688798139828550494
+      Space Invaders - Enemies _ Bosses - Invaders_2: 772774213937950314
+      Space Invaders - Enemies _ Bosses - Invaders_20: -1613222589424971467
+      Space Invaders - Enemies _ Bosses - Invaders_21: 3151352240861776760
+      Space Invaders - Enemies _ Bosses - Invaders_22: 7213031211500058372
+      Space Invaders - Enemies _ Bosses - Invaders_23: 2020816290739776266
+      Space Invaders - Enemies _ Bosses - Invaders_24: -114754131769879598
+      Space Invaders - Enemies _ Bosses - Invaders_25: 4174444823802135565
+      Space Invaders - Enemies _ Bosses - Invaders_26: -1971356971409531195
+      Space Invaders - Enemies _ Bosses - Invaders_27: -3897430845131300832
+      Space Invaders - Enemies _ Bosses - Invaders_28: -3473973002721976784
+      Space Invaders - Enemies _ Bosses - Invaders_29: 8874862090640699881
+      Space Invaders - Enemies _ Bosses - Invaders_3: 5475808685282640335
+      Space Invaders - Enemies _ Bosses - Invaders_30: -163775028340353726
+      Space Invaders - Enemies _ Bosses - Invaders_31: -524882731592515395
+      Space Invaders - Enemies _ Bosses - Invaders_32: -2008813410924981826
+      Space Invaders - Enemies _ Bosses - Invaders_33: -4986379571687094378
+      Space Invaders - Enemies _ Bosses - Invaders_34: -3836790448698427336
+      Space Invaders - Enemies _ Bosses - Invaders_35: -9199943558312707039
+      Space Invaders - Enemies _ Bosses - Invaders_36: -4788468091822062909
+      Space Invaders - Enemies _ Bosses - Invaders_37: 4758461081587032713
+      Space Invaders - Enemies _ Bosses - Invaders_38: -4875841546931313063
+      Space Invaders - Enemies _ Bosses - Invaders_39: 4717905017097002730
+      Space Invaders - Enemies _ Bosses - Invaders_4: -2353932855655903264
+      Space Invaders - Enemies _ Bosses - Invaders_40: -3821349064857438564
+      Space Invaders - Enemies _ Bosses - Invaders_41: 2063663040656750114
+      Space Invaders - Enemies _ Bosses - Invaders_42: 3149877819281627363
+      Space Invaders - Enemies _ Bosses - Invaders_43: -5286663998674254609
+      Space Invaders - Enemies _ Bosses - Invaders_44: -5469725211592940321
+      Space Invaders - Enemies _ Bosses - Invaders_45: -1274519818211961947
+      Space Invaders - Enemies _ Bosses - Invaders_46: 5704111893305518191
+      Space Invaders - Enemies _ Bosses - Invaders_47: 2659830021331470200
+      Space Invaders - Enemies _ Bosses - Invaders_48: -1870961594961375186
+      Space Invaders - Enemies _ Bosses - Invaders_49: -745545792811730273
+      Space Invaders - Enemies _ Bosses - Invaders_5: 1378525593640371646
+      Space Invaders - Enemies _ Bosses - Invaders_50: 2084937478733757403
+      Space Invaders - Enemies _ Bosses - Invaders_51: 7527601772969875949
+      Space Invaders - Enemies _ Bosses - Invaders_52: -2497165470426700103
+      Space Invaders - Enemies _ Bosses - Invaders_53: 1389006761559610590
+      Space Invaders - Enemies _ Bosses - Invaders_54: -8910414281495012655
+      Space Invaders - Enemies _ Bosses - Invaders_55: 9135622571262021162
+      Space Invaders - Enemies _ Bosses - Invaders_56: 7300007568566987288
+      Space Invaders - Enemies _ Bosses - Invaders_57: 391112381162728208
+      Space Invaders - Enemies _ Bosses - Invaders_58: -8082365876461352126
+      Space Invaders - Enemies _ Bosses - Invaders_59: -7236396889545909154
+      Space Invaders - Enemies _ Bosses - Invaders_6: 194855326349069369
+      Space Invaders - Enemies _ Bosses - Invaders_60: -5203821652967027918
+      Space Invaders - Enemies _ Bosses - Invaders_61: 8439041706075497916
+      Space Invaders - Enemies _ Bosses - Invaders_62: 931743430223360984
+      Space Invaders - Enemies _ Bosses - Invaders_63: 637214035964035902
+      Space Invaders - Enemies _ Bosses - Invaders_64: 1553351816233999137
+      Space Invaders - Enemies _ Bosses - Invaders_65: 3826024323403537743
+      Space Invaders - Enemies _ Bosses - Invaders_66: -5860444986617325217
+      Space Invaders - Enemies _ Bosses - Invaders_67: -7431176038455516069
+      Space Invaders - Enemies _ Bosses - Invaders_68: -5566378365723805685
+      Space Invaders - Enemies _ Bosses - Invaders_69: 6769154945272757851
+      Space Invaders - Enemies _ Bosses - Invaders_7: 5648487698056522915
+      Space Invaders - Enemies _ Bosses - Invaders_70: -4548898877535568147
+      Space Invaders - Enemies _ Bosses - Invaders_71: 1286105964506002204
+      Space Invaders - Enemies _ Bosses - Invaders_72: 7087708707189151987
+      Space Invaders - Enemies _ Bosses - Invaders_73: -6463723353294500387
+      Space Invaders - Enemies _ Bosses - Invaders_74: 3972724860016953937
+      Space Invaders - Enemies _ Bosses - Invaders_75: 341610484011261218
+      Space Invaders - Enemies _ Bosses - Invaders_76: -7210403789504853226
+      Space Invaders - Enemies _ Bosses - Invaders_77: -8882802894517640424
+      Space Invaders - Enemies _ Bosses - Invaders_78: -325849325893041780
+      Space Invaders - Enemies _ Bosses - Invaders_79: 3943409274523566867
+      Space Invaders - Enemies _ Bosses - Invaders_8: 8546274896254002440
+      Space Invaders - Enemies _ Bosses - Invaders_80: 5185144550850591724
+      Space Invaders - Enemies _ Bosses - Invaders_81: 4575807525763074534
+      Space Invaders - Enemies _ Bosses - Invaders_82: 2285858014205105708
+      Space Invaders - Enemies _ Bosses - Invaders_83: -131010959190925081
+      Space Invaders - Enemies _ Bosses - Invaders_84: -5177663214755810819
+      Space Invaders - Enemies _ Bosses - Invaders_85: -3982429281803155212
+      Space Invaders - Enemies _ Bosses - Invaders_86: 1612008185437248708
+      Space Invaders - Enemies _ Bosses - Invaders_87: 9104930512606947203
+      Space Invaders - Enemies _ Bosses - Invaders_88: 1949612961525640768
+      Space Invaders - Enemies _ Bosses - Invaders_89: 1697675083787714701
+      Space Invaders - Enemies _ Bosses - Invaders_9: 2902247063770440299
+      Space Invaders - Enemies _ Bosses - Invaders_90: 3529126503842065641
+      Space Invaders - Enemies _ Bosses - Invaders_91: 4750458449372704426
+      Space Invaders - Enemies _ Bosses - Invaders_92: 5363164238364819262
+      Space Invaders - Enemies _ Bosses - Invaders_93: 5690655914836675208
+      Space Invaders - Enemies _ Bosses - Invaders_94: -5674133999899701461
+      Space Invaders - Enemies _ Bosses - Invaders_95: 7566734387310932542
+      Space Invaders - Enemies _ Bosses - Invaders_96: -2774535411426693812
+      Space Invaders - Enemies _ Bosses - Invaders_97: 8576964412279703393
+      Space Invaders - Enemies _ Bosses - Invaders_98: -3887755332979727860
+      Space Invaders - Enemies _ Bosses - Invaders_99: -5647177078911217471
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
