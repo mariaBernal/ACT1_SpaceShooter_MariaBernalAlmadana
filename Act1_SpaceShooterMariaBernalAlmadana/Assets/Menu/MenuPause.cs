@@ -1,0 +1,42 @@
+using System;
+using Unity.VisualScripting;
+using UnityEngine;
+using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
+
+public class MenuPause : MonoBehaviour
+{
+
+    public GameObject pauseMenu;
+
+    private bool isPaused;
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+
+
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        if (pauseMenu.activeInHierarchy)
+        {
+           
+            Time.timeScale = 0f; //detiene el avance del tiempo escalado del juego
+        }
+
+    }
+    public void Continue()
+    {
+        //desactivar el panel de pausa y volver al juego
+        pauseMenu.SetActive(false);
+        Time.timeScale = 1f; //reanuda el avance del tiempo escalado del juego
+    }
+    public void StartMenu()
+    {
+        Time.timeScale = 1f; //reanuda el avance del tiempo escalado del juego
+        SceneManager.LoadScene("MenuInicio");
+    }
+
+}

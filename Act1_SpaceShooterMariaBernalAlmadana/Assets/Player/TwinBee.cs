@@ -14,6 +14,7 @@ public class TwinBee : MonoBehaviour
     [SerializeField] InputActionReference shot;
     [SerializeField] InputActionReference bomb;
 
+
     private void Awake()
     {
 
@@ -60,11 +61,13 @@ public class TwinBee : MonoBehaviour
         move.action.Disable();
         shot.action.Disable();
         bomb.action.Disable();
+      
 
         move.action.started -= OnMove;
         move.action.performed -= OnMove;
         move.action.canceled -= OnMove;
         shot.action.started -= OnShot;
+       
     }
 
     Vector2 rawMovement;
@@ -80,5 +83,6 @@ public class TwinBee : MonoBehaviour
     {
         mustShot = true;
     }
+
 
 }

@@ -21,6 +21,7 @@ public class MenuInicio : MonoBehaviour
     }
     public void Play()
     {
+        Time.timeScale = 1f;
         SceneManager.LoadScene("Game");
     }
     public void Options()
