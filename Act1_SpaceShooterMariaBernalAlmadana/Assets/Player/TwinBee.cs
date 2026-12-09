@@ -13,7 +13,7 @@ public class TwinBee : MonoBehaviour
     [Space()]
     [SerializeField] InputActionReference shot;
     [SerializeField] InputActionReference bomb;
-
+    [SerializeField] private AudioSource audioShot;
 
     private void Awake()
     {
@@ -51,6 +51,8 @@ public class TwinBee : MonoBehaviour
         {
             mustShot = false;
             Instantiate(shotPrefab, shotPosition.position, Quaternion.identity);
+            //sonido disparo
+            audioShot.Play();
         }
         // movimiento del player
         transform.position += (Vector3)(rawMovement *10f) * Time.deltaTime;

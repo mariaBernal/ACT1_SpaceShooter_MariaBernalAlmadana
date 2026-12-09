@@ -36,6 +36,7 @@ public class MenuPause : MonoBehaviour
     public void StartMenu()
     {
         Time.timeScale = 1f; //reanuda el avance del tiempo escalado del juego
+
         SceneManager.LoadScene("MenuInicio");
     }
 
