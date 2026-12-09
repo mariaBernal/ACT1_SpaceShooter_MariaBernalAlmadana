@@ -1,5 +1,7 @@
+using System;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using System.Collections;
 
 public class MenuInicio : MonoBehaviour
 {
@@ -7,7 +9,8 @@ public class MenuInicio : MonoBehaviour
 
 
     public GameObject OptionsPanel;
-    
+    [SerializeField] Animator transitionAnimation;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -21,7 +24,14 @@ public class MenuInicio : MonoBehaviour
     }
     public void Play()
     {
+        StartCoroutine(PlayGame());
+    }
+
+   IEnumerator PlayGame()
+    {
         Time.timeScale = 1f;
+        transitionAnimation.SetTrigger("exit");
+        yield return new WaitForSeconds(0.5f);
         SceneManager.LoadScene("Game");
     }
     public void Options()
