@@ -6,11 +6,13 @@ public class MenuOptions : MonoBehaviour
 {
     public Slider Volumen;
     public Toggle FullScreen;
-
+    //[SerializeField] private AudioSource sonido;
+    [SerializeField] Animator transitionAnimation;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        Volumen.value= AudioListener.volume;
+        //Volumen.value = sonido.volume;
+        Volumen.value = AudioListener.volume;
         FullScreen.isOn = Screen.fullScreen;
     }
 
@@ -20,9 +22,11 @@ public class MenuOptions : MonoBehaviour
         
     }
 
-    public void SetVolumen(float volumen)
+    public void SetVolumen()
     {
-        AudioListener.volume = volumen;
+        //sonido.volume = Volumen.value;
+        AudioListener.volume = Volumen.value;
+       // Debug.Log("Volumen: " + AudioListener.volume);
     }
 
     public void SetFullScreen(bool isFullScreen)
@@ -32,7 +36,9 @@ public class MenuOptions : MonoBehaviour
 
     public void Back()
     {
+
         //desactivar el panel de opciones y volver al menu principal
         gameObject.SetActive(false);
+        transitionAnimation.SetTrigger("option back");
     }
 }
