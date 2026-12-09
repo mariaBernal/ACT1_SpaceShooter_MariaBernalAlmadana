@@ -8,10 +8,16 @@ public class EnemyInstantiator : MonoBehaviour
     [SerializeField] Transform topLeft;
     [SerializeField] Transform bottomRight;
 
-    [SerializeField] float timeToInstantiateEnemy = 3f;
+    [SerializeField] float timeToInstantiateEnemy = 5f;
+    [SerializeField] float timeMinToInstantiateEnemy = 0.5f;
+    [SerializeField] float difficultIncrement = 0.01f;
+    private float spawnTime = 0f;
+    private float elapsedTime = 0f;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        spawnTime = timeToInstantiateEnemy;
         StartCoroutine(InstantiateCoroutine());
     }
 
@@ -20,14 +26,27 @@ public class EnemyInstantiator : MonoBehaviour
         // Instanciar enemigos cada timeToInstantiateEnemy segundos
         while (true)
         {
-            yield return new WaitForSeconds(timeToInstantiateEnemy);
+            yield return new WaitForSeconds(spawnTime);
 
-            float randx = Random.Range(topLeft.position.x, bottomRight.position.x);
-            float randy = Random.Range(bottomRight.position.y, topLeft.position.y);
-            
-            Vector3 instantiationPosition = new Vector3(randx, randy, 0f);
+            //aumentamos números de enemigos cada 10 segundos
+            int enemiesToSpawn = 1 + Mathf.FloorToInt(elapsedTime / 10);
+            //max de enemigos permitidos
+            if (enemiesToSpawn > 5)
+            {
 
-            Instantiate(enemyPrefab, instantiationPosition, Quaternion.identity);
+                enemiesToSpawn = 5;
+            }
+
+            for (int i = 0; i < enemiesToSpawn; i++)
+            {
+                float randx = Random.Range(topLeft.position.x, bottomRight.position.x);
+                float randy = Random.Range(bottomRight.position.y, topLeft.position.y);
+
+                Vector3 instantiationPosition = new Vector3(randx, randy, 0f);
+
+                Instantiate(enemyPrefab, instantiationPosition, Quaternion.identity);
+            }
+           
             
         }
     }
@@ -35,6 +54,15 @@ public class EnemyInstantiator : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+        //reducir el tiempo de espera progresivamente segun pasa el tiempo
+        if (spawnTime > timeMinToInstantiateEnemy)
+        {
+            spawnTime -= difficultIncrement * Time.deltaTime;
+
+            //asegurar que no sea menor al limite establecido
+            spawnTime = Mathf.Max(spawnTime, timeMinToInstantiateEnemy);
+        }
+        elapsedTime += Time.deltaTime;
+
     }
 }
