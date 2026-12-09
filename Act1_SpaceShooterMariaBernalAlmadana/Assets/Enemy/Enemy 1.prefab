@@ -85,6 +85,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Enemy1
   speed: -10
   lifitime: 10
+  valorpuntos: 1
 --- !u!50 &3090753546689540048
 Rigidbody2D:
   serializedVersion: 5
@@ -223,7 +224,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 2565572210492079512, guid: a75aaca299c3ba34a8b23dbd02f39ee1, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}

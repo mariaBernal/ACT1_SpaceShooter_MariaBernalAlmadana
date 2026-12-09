@@ -1,9 +1,13 @@
+using System;
 using UnityEngine;
 
 public class Enemy1 : MonoBehaviour
 {
     [SerializeField] private float speed = -10f;
     [SerializeField] private float lifitime = 10f;
+
+    public static Action<int> enemyDestroyed;
+    [SerializeField] private int valorpuntos;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -19,9 +23,9 @@ public class Enemy1 : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-       
-      
-       Destroy(gameObject);
+        enemyDestroyed?.Invoke(valorpuntos);//signo interrogacion es para saber que el valor no es nulo
+        //Debug.Log("Enemy Destroyed ................."+ valorpuntos);
+        Destroy(gameObject);
         
     }
 }
