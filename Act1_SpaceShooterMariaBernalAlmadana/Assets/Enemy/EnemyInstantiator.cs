@@ -4,7 +4,7 @@ using System.Collections;
 public class EnemyInstantiator : MonoBehaviour
 {
 
-    [SerializeField] GameObject enemyPrefab;
+    [SerializeField] GameObject[] enemyPrefab;
     [SerializeField] Transform topLeft;
     [SerializeField] Transform bottomRight;
 
@@ -36,17 +36,24 @@ public class EnemyInstantiator : MonoBehaviour
 
                 enemiesToSpawn = 5;
             }
-
-            for (int i = 0; i < enemiesToSpawn; i++)
+            for (int j = 0; j < enemyPrefab.Length; j++) 
             {
-                float randx = Random.Range(topLeft.position.x, bottomRight.position.x);
-                float randy = Random.Range(bottomRight.position.y, topLeft.position.y);
+                for (int i = 0; i < enemiesToSpawn; i++)
+                {
+                    float randx = Random.Range(topLeft.position.x, bottomRight.position.x);
+                    float randy = Random.Range(bottomRight.position.y, topLeft.position.y);
 
-                Vector3 instantiationPosition = new Vector3(randx, randy, 0f);
+                    Vector3 instantiationPosition = new Vector3(randx, randy, 0f);
 
-                Instantiate(enemyPrefab, instantiationPosition, Quaternion.identity);
+                    Instantiate(enemyPrefab[j], instantiationPosition, Quaternion.identity);
+                }
+
+
             }
-           
+
+
+                
+        
             
         }
     }

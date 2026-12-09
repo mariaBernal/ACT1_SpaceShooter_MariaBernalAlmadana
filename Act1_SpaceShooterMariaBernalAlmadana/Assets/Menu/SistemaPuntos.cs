@@ -18,10 +18,12 @@ public class SistemaPuntos : MonoBehaviour
     private void OnEnable()
     {
         Enemy1.enemyDestroyed += Sumarpuntos;
+        Enemy2.enemyDestroyed += Sumarpuntos;
     }
     private void OnDisable()
     {
         Enemy1.enemyDestroyed -= Sumarpuntos;
+        Enemy2.enemyDestroyed -= Sumarpuntos;
     }
     void Sumarpuntos(int cantidadEntrada)
     {
