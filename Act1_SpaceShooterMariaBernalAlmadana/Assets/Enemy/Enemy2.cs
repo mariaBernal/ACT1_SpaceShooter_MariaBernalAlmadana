@@ -30,6 +30,7 @@ public class Enemy2 : MonoBehaviour
         enemyDestroyed?.Invoke(valorpuntos);//signo interrogacion es para saber que el valor no es nulo
         //Debug.Log("Enemy Destroyed ................."+ valorpuntos);
         Destroy(gameObject);
-        
+        Destroy(collision.gameObject);//destruit el shot que ha colisionado con el enemigo
+
     }
 }

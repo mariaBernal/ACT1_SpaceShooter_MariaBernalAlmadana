@@ -366,10 +366,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e217a4174e0245442b9ecf4470908e98, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyInstantiator
-  enemyPrefab: {fileID: 165923316033520019, guid: ab58625a7f64bf84aa0a334862463bd6, type: 3}
+  enemyPrefab:
+  - {fileID: 165923316033520019, guid: ab58625a7f64bf84aa0a334862463bd6, type: 3}
+  - {fileID: 165923316033520019, guid: ff15281db49861a44b6149641ca4404c, type: 3}
+  - {fileID: 165923316033520019, guid: 931facff2e792974f95480ce825f9ace, type: 3}
   topLeft: {fileID: 116554939}
   bottomRight: {fileID: 1734710029}
   timeToInstantiateEnemy: 3
+  timeMinToInstantiateEnemy: 0.5
+  difficultIncrement: 0.05
 --- !u!4 &357033607
 Transform:
   m_ObjectHideFlags: 0
