@@ -1,7 +1,9 @@
 using System;
+using TMPro;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 public class TwinBee : MonoBehaviour
 {
     [Header("Shot")]
@@ -14,6 +16,10 @@ public class TwinBee : MonoBehaviour
     [SerializeField] InputActionReference shot;
     [SerializeField] InputActionReference bomb;
     [SerializeField] private AudioSource audioShot;
+    [SerializeField] private TextMeshProUGUI textopuntosVida;
+
+    private int vida = 100;
+
 
     private void Awake()
     {
@@ -86,5 +92,26 @@ public class TwinBee : MonoBehaviour
         mustShot = true;
     }
 
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        //etiqueta para identificar enemigos o ataques
+        if (collision.CompareTag("Enemy"))
+        {
+            vida--;
+            vida = Mathf.Max(vida, 0);
+
+            if (vida <= 0)
+            {
+                Debug.Log("El jugador ha muerto");
+                SceneManager.LoadScene("Game Over");
+            }
+
+            if (textopuntosVida != null)
+            {
+                textopuntosVida.text = "Vida: " + vida;
+            }
+        }
+
+    }
 
 }

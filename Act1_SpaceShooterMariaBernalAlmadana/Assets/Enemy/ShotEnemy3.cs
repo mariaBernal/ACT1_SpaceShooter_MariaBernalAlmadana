@@ -8,7 +8,10 @@ public class ShotEnemy3 : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        Destroy(gameObject, lifitime);
+        if (gameObject.CompareTag("Enemy"))
+        {
+            Destroy(gameObject, lifitime);
+        }
     }
 
     // Update is called once per frame

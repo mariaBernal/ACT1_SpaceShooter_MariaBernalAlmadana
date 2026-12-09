@@ -44,10 +44,15 @@ public class Enemy3 : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        enemyDestroyed?.Invoke(valorpuntos);//signo interrogacion es para saber que el valor no es nulo
-       
-        Destroy(gameObject);
-        Destroy(collision.gameObject);//destruit el shot que ha colisionado con el enemigo
+        
+
+        if(collision.CompareTag("Shot")) //desaparecen el enemigo y el disparo, y se suman puntos.
+        {
+            enemyDestroyed?.Invoke(valorpuntos);//signo interrogacion es para saber que el valor no es nulo
+            Destroy(gameObject);
+            Destroy(collision.gameObject);//destruit el shot que ha colisionado con el enemigo
+        }
+
 
     }
 }
