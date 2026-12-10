@@ -62,7 +62,7 @@ public class TwinBee : MonoBehaviour
         {
 
             mustShot = false;
-            Debug.Log(tripleShot);
+            Debug.Log("tripleShot antes de disparar: " + tripleShot);
             if (tripleShot)
             {
                 Debug.Log("Triple Shot activado");
@@ -169,7 +169,7 @@ public class TwinBee : MonoBehaviour
     public void BuyTripleShot()
     {
         tripleShot = true;
-        Debug.Log("Triple Shot comprado");
+        Debug.Log("Triple Shot comprado: " + tripleShot);
 
     }
 
