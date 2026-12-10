@@ -8,7 +8,7 @@ public class ShotEnemy3 : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        if (gameObject.CompareTag("Enemy"))
+        if (gameObject.CompareTag("ShotEnemy"))
         {
             Destroy(gameObject, lifitime);
         }
@@ -19,4 +19,18 @@ public class ShotEnemy3 : MonoBehaviour
     {
         transform.position += Vector3.down * speed * Time.deltaTime;
     }
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+
+
+        if (collision.CompareTag("ShotBomb")) //desaparecen el enemigo y el disparo, y se suman puntos.
+        {
+            
+            Destroy(gameObject);
+            //Destroy(collision.gameObject);//destruit el shotBomb que ha colisionado con el enemigo shot
+        }
+
+    }
+    
 }

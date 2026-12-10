@@ -4,11 +4,13 @@ using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
+
 public class TwinBee : MonoBehaviour
 {
     [Header("Shot")]
     [SerializeField] GameObject shotPrefab;
     [SerializeField] Transform  shotPosition;
+    private bool tripleShot = false;
 
     [Header("InputActions")]
     [SerializeField] InputActionReference move;
@@ -19,8 +21,12 @@ public class TwinBee : MonoBehaviour
     [SerializeField] private AudioSource herido;
     [SerializeField] private TextMeshProUGUI textopuntosVida;
 
+    [Header("Bomba laser")]
+    [SerializeField] GameObject laserBomb;
+    [SerializeField] private TextMeshProUGUI textTimeBomb;
+    float bombCooldown = 10f;
     private int vida = 100;
-
+    private float nextBombTime = 0f;
 
     private void Awake()
     {
@@ -38,16 +44,14 @@ public class TwinBee : MonoBehaviour
         move.action.canceled += OnMove;
 
         shot.action.started += OnShot;
+        bomb.action.started += OnBomb;
     }
-
-
-
-
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        if (textTimeBomb != null)
+            textTimeBomb.text = "READY";
     }
 
     // Update is called once per frame
@@ -56,13 +60,52 @@ public class TwinBee : MonoBehaviour
         //movimiento de la bala
         if (mustShot)
         {
+
             mustShot = false;
-            Instantiate(shotPrefab, shotPosition.position, Quaternion.identity);
+            Debug.Log(tripleShot);
+            if (tripleShot)
+            {
+                Debug.Log("Triple Shot activado");
+                float separation = shotPrefab.transform.localScale.x * 1.5f; // separacion para que no se solapen los shots
+
+                Instantiate(shotPrefab, shotPosition.position, Quaternion.identity);
+                Instantiate(shotPrefab, shotPosition.position + Vector3.left * separation, Quaternion.identity);
+                Instantiate(shotPrefab, shotPosition.position + Vector3.right * separation, Quaternion.identity);
+
+            }
+            else
+            {
+                Instantiate(shotPrefab, shotPosition.position, Quaternion.identity);
+            }
+         
             //sonido disparo
             audioShot.Play();
         }
         // movimiento del player
         transform.position += (Vector3)(rawMovement *10f) * Time.deltaTime;
+
+        //movimiento laser Bomb si paso 5 segundos
+        if (mustBomb)
+        {
+            mustBomb = false;
+            if (Time.time >= nextBombTime)
+            {
+                Instantiate(laserBomb, shotPosition.position, Quaternion.identity);
+
+                nextBombTime = Time.time + bombCooldown;
+            }
+
+        }
+        float waitTime = nextBombTime - Time.time;
+
+        if (waitTime > 0)
+        {
+            textTimeBomb.text = Mathf.CeilToInt(waitTime).ToString();
+        }
+        else
+        {
+            textTimeBomb.text = "READY";
+        }
     }
 
     private void OnDisable()
@@ -76,7 +119,8 @@ public class TwinBee : MonoBehaviour
         move.action.performed -= OnMove;
         move.action.canceled -= OnMove;
         shot.action.started -= OnShot;
-       
+        bomb.action.started -= OnBomb;
+
     }
 
     Vector2 rawMovement;
@@ -93,10 +137,16 @@ public class TwinBee : MonoBehaviour
         mustShot = true;
     }
 
+    bool mustBomb = false;
+    private void OnBomb(InputAction.CallbackContext context)
+    {
+        mustBomb = true;
+    }
+
     private void OnTriggerEnter2D(Collider2D collision)
     {
         //etiqueta para identificar enemigos o ataques
-        if (collision.CompareTag("Enemy"))
+        if (collision.CompareTag("Enemy") || collision.CompareTag("ShotEnemy"))
         {
             vida--;
             vida = Mathf.Max(vida, 0);
@@ -114,6 +164,12 @@ public class TwinBee : MonoBehaviour
                 textopuntosVida.text = "Vida: " + vida;
             }
         }
+
+    }
+    public void BuyTripleShot()
+    {
+        tripleShot = true;
+        Debug.Log("Triple Shot comprado");
 
     }
 

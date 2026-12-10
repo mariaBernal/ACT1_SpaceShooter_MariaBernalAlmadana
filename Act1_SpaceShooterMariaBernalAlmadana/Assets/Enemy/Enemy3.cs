@@ -5,7 +5,7 @@ public class Enemy3 : MonoBehaviour
 {
     [SerializeField] private float speedVertical = -1f;
     [SerializeField] private float speedHorizontal = 1.5f;
-    [SerializeField] private float lifitime = 10f;
+    [SerializeField] private float lifitime = 15f;
     [SerializeField] private float amplitud = 15f;
 
     public static Action<int> enemyDestroyed;

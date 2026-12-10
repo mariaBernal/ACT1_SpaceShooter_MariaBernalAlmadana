@@ -3,7 +3,7 @@ using UnityEngine;
 public class Shot : MonoBehaviour
 {
     [SerializeField] private float speed = 5f;
-    [SerializeField] private float lifitime = 5f;
+    [SerializeField] private float lifitime = 1f;
     private Vector3 originalScale;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -24,7 +24,7 @@ public class Shot : MonoBehaviour
     void PowerUp()
     {
         int powerLevel = Mathf.FloorToInt(Time.timeSinceLevelLoad/ 60f); // Mejora o power up aplicado cada 60 segundos
-        float sizeMultiplier = 1.5f; // Multiplicar tamaño x1.25
+        float sizeMultiplier = 1.75f; // Multiplicar tamaño x1.75
         float newSize = Mathf.Pow(sizeMultiplier, powerLevel);
         transform.localScale = originalScale * newSize;
 

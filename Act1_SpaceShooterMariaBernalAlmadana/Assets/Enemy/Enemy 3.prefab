@@ -112,7 +112,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Enemy3
   speedVertical: -1
   speedHorizontal: 1.5
-  lifitime: 10
+  lifitime: 15
   amplitud: 15
   valorpuntos: 10
   tiempoDisparo: 1

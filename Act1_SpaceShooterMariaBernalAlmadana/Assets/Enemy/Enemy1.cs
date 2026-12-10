@@ -25,7 +25,7 @@ public class Enemy1 : MonoBehaviour
     {
         
         
-        if (collision.CompareTag("Shot")) //desaparecen el enemigo y el disparo, y se suman puntos.
+        if (collision.CompareTag("Shot") ) //desaparecen el enemigo y el disparo, y se suman puntos.
         {
             enemyDestroyed?.Invoke(valorpuntos);//signo interrogacion es para saber que el valor no es nulo
             Destroy(gameObject);

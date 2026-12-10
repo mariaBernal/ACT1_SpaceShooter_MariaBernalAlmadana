@@ -1,0 +1,1601 @@
+fileFormatVersion: 2
+guid: 98b894310d99bd7429ab9a3f7f98db17
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4627687868425772693
+    second: bomblaser_0
+  - first:
+      213: 5404607150641949373
+    second: bomblaser_1
+  - first:
+      213: -1015194337874186061
+    second: bomblaser_2
+  - first:
+      213: -5705314652155675343
+    second: bomblaser_3
+  - first:
+      213: 5267830706397680168
+    second: bomblaser_4
+  - first:
+      213: 8496403227808238210
+    second: bomblaser_5
+  - first:
+      213: -3936632741817006700
+    second: bomblaser_6
+  - first:
+      213: 7196895295180997744
+    second: bomblaser_7
+  - first:
+      213: 2630941522633187269
+    second: bomblaser_8
+  - first:
+      213: -3098038891413575310
+    second: bomblaser_9
+  - first:
+      213: 657325077292117948
+    second: bomblaser_10
+  - first:
+      213: 5165951979192305418
+    second: bomblaser_11
+  - first:
+      213: 6724473213428020563
+    second: bomblaser_12
+  - first:
+      213: -279192133104697749
+    second: bomblaser_13
+  - first:
+      213: -1480407051603671346
+    second: bomblaser_14
+  - first:
+      213: 5353265965256571197
+    second: bomblaser_15
+  - first:
+      213: 1722109262424969186
+    second: bomblaser_16
+  - first:
+      213: 6052411958079439099
+    second: bomblaser_17
+  - first:
+      213: -8751337743812241711
+    second: bomblaser_18
+  - first:
+      213: -7810847426211738720
+    second: bomblaser_19
+  - first:
+      213: -3497664201834309081
+    second: bomblaser_20
+  - first:
+      213: 4700619511965926728
+    second: bomblaser_21
+  - first:
+      213: -3587491601960030437
+    second: bomblaser_22
+  - first:
+      213: 5844354378749688644
+    second: bomblaser_23
+  - first:
+      213: 1477075557137685487
+    second: bomblaser_24
+  - first:
+      213: 4654667665566606492
+    second: bomblaser_25
+  - first:
+      213: 6385379174182740388
+    second: bomblaser_26
+  - first:
+      213: -538520816977430198
+    second: bomblaser_27
+  - first:
+      213: -5009972030025001597
+    second: bomblaser_28
+  - first:
+      213: 5015569093771274333
+    second: bomblaser_29
+  - first:
+      213: -7777814806528407767
+    second: bomblaser_30
+  - first:
+      213: -1651789075684258484
+    second: bomblaser_31
+  - first:
+      213: 7221632346893459830
+    second: bomblaser_32
+  - first:
+      213: -548789613648777339
+    second: bomblaser_33
+  - first:
+      213: 6111030259896856754
+    second: bomblaser_34
+  - first:
+      213: 1360571189484146027
+    second: bomblaser_35
+  - first:
+      213: 6358697954051406300
+    second: bomblaser_36
+  - first:
+      213: -5173602769795960414
+    second: bomblaser_37
+  - first:
+      213: 7425546427431434327
+    second: bomblaser_38
+  - first:
+      213: -7866448238312503900
+    second: bomblaser_39
+  - first:
+      213: -6901635286737350785
+    second: bomblaser_40
+  - first:
+      213: 655314120438188740
+    second: bomblaser_41
+  - first:
+      213: -1471744331101379039
+    second: bomblaser_42
+  - first:
+      213: 4031421482485100660
+    second: bomblaser_43
+  - first:
+      213: 1761214410335440403
+    second: bomblaser_44
+  - first:
+      213: -1463841811321208563
+    second: bomblaser_45
+  - first:
+      213: -5733163738022073972
+    second: bomblaser_46
+  - first:
+      213: -7385813417906246007
+    second: bomblaser_47
+  - first:
+      213: 6150958089114804042
+    second: bomblaser_48
+  - first:
+      213: -6586310845579254497
+    second: bomblaser_49
+  - first:
+      213: -1581091584755827101
+    second: bomblaser_50
+  - first:
+      213: -8191717803590790966
+    second: bomblaser_51
+  - first:
+      213: -5281290375511462174
+    second: bomblaser_52
+  - first:
+      213: -5904958803301982317
+    second: bomblaser_53
+  - first:
+      213: 6205275034272944508
+    second: bomblaser_54
+  - first:
+      213: 7858486607591025626
+    second: bomblaser_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bomblaser_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 421
+        width: 62
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b61e817f66627cfb0800000000000000
+      internalID: -4627687868425772693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_1
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 389
+        width: 27
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbaac849195010b40800000000000000
+      internalID: 5404607150641949373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_2
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 273
+        width: 78
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b07501e02e49e1f0800000000000000
+      internalID: -1015194337874186061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: greenBombLaser
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 352
+        width: 147
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13dfd6a4d86a2d0b0800000000000000
+      internalID: -5705314652155675343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_4
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 418
+        width: 31
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8229ab70e181b1940800000000000000
+      internalID: 5267830706397680168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_5
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 402
+        width: 22
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a0ef548b949e570800000000000000
+      internalID: 8496403227808238210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_6
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 404
+        width: 49
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49543d4e0654e59c0800000000000000
+      internalID: -3936632741817006700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_7
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 398
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07481f2e32280e360800000000000000
+      internalID: 7196895295180997744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_8
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 379
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cf5061206bf28420800000000000000
+      internalID: 2630941522633187269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_9
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 360
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 279e2f8da0e8105d0800000000000000
+      internalID: -3098038891413575310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_10
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 367
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbfe3f5dca94f1900800000000000000
+      internalID: 657325077292117948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_11
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 320
+        width: 53
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a07cb7664f521b740800000000000000
+      internalID: 5165951979192305418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_12
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 346
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 355b10482c0225d50800000000000000
+      internalID: 6724473213428020563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_13
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 320
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6ef532fb3c102cf0800000000000000
+      internalID: -279192133104697749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_14
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 189
+        width: 62
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec60e2e41a9847be0800000000000000
+      internalID: -1480407051603671346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_15
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 297
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d397e47580f9a4a40800000000000000
+      internalID: 5353265965256571197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_16
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 257
+        width: 24
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef0043004926e710800000000000000
+      internalID: 1722109262424969186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 186
+        width: 48
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf0c6abdb9c7ef350800000000000000
+      internalID: 6052411958079439099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 81
+        width: 117
+        height: 117
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d65a9640b00d8680800000000000000
+      internalID: -8751337743812241711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_19
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 233
+        width: 40
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab00e546ab4a9390800000000000000
+      internalID: -7810847426211738720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_20
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 208
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72ad01a90fcc57fc0800000000000000
+      internalID: -3497664201834309081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_21
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 203
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 845cffa8a84fb3140800000000000000
+      internalID: 4700619511965926728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_22
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 194
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1fa976356ba63ec0800000000000000
+      internalID: -3587491601960030437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_23
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 196
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44bbfdeb7515b1150800000000000000
+      internalID: 5844354378749688644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_24
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 246
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feb9a91b460af7410800000000000000
+      internalID: 1477075557137685487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_25
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 162
+        width: 25
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9428919493b89040800000000000000
+      internalID: 4654667665566606492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_26
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 64
+        width: 46
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a1e659178c6d9850800000000000000
+      internalID: 6385379174182740388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_27
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 112
+        width: 32
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4938ef8b2ac688f0800000000000000
+      internalID: -538520816977430198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_28
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 137
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38597bf8bf0097ab0800000000000000
+      internalID: -5009972030025001597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_29
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 126
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d582aa46481ea9540800000000000000
+      internalID: 5015569093771274333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_30
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 117
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 927c91064a6af0490800000000000000
+      internalID: -7777814806528407767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_31
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 115
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d08f3569aa319e0800000000000000
+      internalID: -1651789075684258484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_32
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 119
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6712e0f8b54683460800000000000000
+      internalID: 7221632346893459830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_33
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 108
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f6a0601ce4268f0800000000000000
+      internalID: -548789613648777339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_34
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 99
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b0b0dcc4adbec450800000000000000
+      internalID: 6111030259896856754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_35
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 110
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6d45d8c948b1e210800000000000000
+      internalID: 1360571189484146027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_36
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 104
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd9bc317912ae3850800000000000000
+      internalID: 6358697954051406300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_37
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 110
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1b55911bba338b0800000000000000
+      internalID: -5173602769795960414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_38
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 97
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 758b83e2227dc0760800000000000000
+      internalID: 7425546427431434327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_39
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 76
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a5c2676103c4d290800000000000000
+      internalID: -7866448238312503900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_40
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 74
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f08bce5477830a0800000000000000
+      internalID: -6901635286737350785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_41
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 58
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca040578b4281900800000000000000
+      internalID: 655314120438188740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_42
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 82
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 126e1881450539be0800000000000000
+      internalID: -1471744331101379039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_43
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 71
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 470376b9a7c72f730800000000000000
+      internalID: 4031421482485100660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31ec755cc27117810800000000000000
+      internalID: 1761214410335440403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_45
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 65
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d01c5dcd0a36fabe0800000000000000
+      internalID: -1463841811321208563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_46
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 76
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c892b04b4f5bf60b0800000000000000
+      internalID: -5733163738022073972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_47
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 65
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e626004d1508990800000000000000
+      internalID: -7385813417906246007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_48
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 66
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4fd00afac79c5550800000000000000
+      internalID: 6150958089114804042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_49
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 63
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1522f48e29b894a0800000000000000
+      internalID: -6586310845579254497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_50
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 42
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ef445a495de0ae0800000000000000
+      internalID: -1581091584755827101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_51
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 42
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac05ab82f0c215e80800000000000000
+      internalID: -8191717803590790966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_52
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 56
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ee23fb826615b6b0800000000000000
+      internalID: -5281290375511462174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_53
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 42
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39f9ed3114f5d0ea0800000000000000
+      internalID: -5904958803301982317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_54
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 55
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c71507744c09d1650800000000000000
+      internalID: 6205275034272944508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bomblaser_55
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 47
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adba0adfee3fe0d60800000000000000
+      internalID: 7858486607591025626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1898b07b49f083b488bcdb364ce5496d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bomblaser_0: -4627687868425772693
+      bomblaser_1: 5404607150641949373
+      bomblaser_10: 657325077292117948
+      bomblaser_11: 5165951979192305418
+      bomblaser_12: 6724473213428020563
+      bomblaser_13: -279192133104697749
+      bomblaser_14: -1480407051603671346
+      bomblaser_15: 5353265965256571197
+      bomblaser_16: 1722109262424969186
+      bomblaser_17: 6052411958079439099
+      bomblaser_18: -8751337743812241711
+      bomblaser_19: -7810847426211738720
+      bomblaser_2: -1015194337874186061
+      bomblaser_20: -3497664201834309081
+      bomblaser_21: 4700619511965926728
+      bomblaser_22: -3587491601960030437
+      bomblaser_23: 5844354378749688644
+      bomblaser_24: 1477075557137685487
+      bomblaser_25: 4654667665566606492
+      bomblaser_26: 6385379174182740388
+      bomblaser_27: -538520816977430198
+      bomblaser_28: -5009972030025001597
+      bomblaser_29: 5015569093771274333
+      bomblaser_30: -7777814806528407767
+      bomblaser_31: -1651789075684258484
+      bomblaser_32: 7221632346893459830
+      bomblaser_33: -548789613648777339
+      bomblaser_34: 6111030259896856754
+      bomblaser_35: 1360571189484146027
+      bomblaser_36: 6358697954051406300
+      bomblaser_37: -5173602769795960414
+      bomblaser_38: 7425546427431434327
+      bomblaser_39: -7866448238312503900
+      bomblaser_4: 5267830706397680168
+      bomblaser_40: -6901635286737350785
+      bomblaser_41: 655314120438188740
+      bomblaser_42: -1471744331101379039
+      bomblaser_43: 4031421482485100660
+      bomblaser_44: 1761214410335440403
+      bomblaser_45: -1463841811321208563
+      bomblaser_46: -5733163738022073972
+      bomblaser_47: -7385813417906246007
+      bomblaser_48: 6150958089114804042
+      bomblaser_49: -6586310845579254497
+      bomblaser_5: 8496403227808238210
+      bomblaser_50: -1581091584755827101
+      bomblaser_51: -8191717803590790966
+      bomblaser_52: -5281290375511462174
+      bomblaser_53: -5904958803301982317
+      bomblaser_54: 6205275034272944508
+      bomblaser_55: 7858486607591025626
+      bomblaser_6: -3936632741817006700
+      bomblaser_7: 7196895295180997744
+      bomblaser_8: 2630941522633187269
+      bomblaser_9: -3098038891413575310
+      greenBombLaser: -5705314652155675343
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
