@@ -65,7 +65,8 @@ public class MenuPause : MonoBehaviour
     {
         
         player.BuyTripleShot();
-        points.text = (int.Parse(points.text) - pointsPrice).ToString();
+        
+        Enemy1.enemyDestroyed?.Invoke(-pointsPrice);
         Destroy(buyShot3.gameObject);
     }
 }

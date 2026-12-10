@@ -3,7 +3,7 @@ using TMPro;
 public class SistemaPuntos : MonoBehaviour
 {
     [SerializeField] TextMeshProUGUI puntosText;
-    [SerializeField] int cantidadPuntos;
+    public int cantidadPuntos;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
