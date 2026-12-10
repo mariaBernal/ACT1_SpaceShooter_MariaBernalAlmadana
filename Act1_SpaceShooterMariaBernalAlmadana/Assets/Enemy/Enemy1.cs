@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class Enemy1 : MonoBehaviour
 {
-    [SerializeField] private float speed = -10f;
+    [SerializeField] private float speed = -5f;
     [SerializeField] private float lifitime = 10f;
 
     public static Action<int> enemyDestroyed;

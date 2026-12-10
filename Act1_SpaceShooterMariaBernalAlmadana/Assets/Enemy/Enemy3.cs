@@ -3,10 +3,10 @@ using UnityEngine;
 
 public class Enemy3 : MonoBehaviour
 {
-    [SerializeField] private float speedVertical = -2f;
+    [SerializeField] private float speedVertical = -1f;
     [SerializeField] private float speedHorizontal = 1.5f;
     [SerializeField] private float lifitime = 10f;
-    [SerializeField] private float amplitud = 20f;
+    [SerializeField] private float amplitud = 15f;
 
     public static Action<int> enemyDestroyed;
     [SerializeField] private int valorpuntos=10;

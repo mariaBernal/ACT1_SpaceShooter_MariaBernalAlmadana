@@ -16,6 +16,7 @@ public class TwinBee : MonoBehaviour
     [SerializeField] InputActionReference shot;
     [SerializeField] InputActionReference bomb;
     [SerializeField] private AudioSource audioShot;
+    [SerializeField] private AudioSource herido;
     [SerializeField] private TextMeshProUGUI textopuntosVida;
 
     private int vida = 100;
@@ -99,6 +100,8 @@ public class TwinBee : MonoBehaviour
         {
             vida--;
             vida = Mathf.Max(vida, 0);
+            Destroy(collision.gameObject);
+            herido.Play();
 
             if (vida <= 0)
             {

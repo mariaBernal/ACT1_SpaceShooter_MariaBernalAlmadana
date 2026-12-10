@@ -110,12 +110,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eed6f323a71afb2409da39bf4c9dd644, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy3
-  speedVertical: -2
-  speedHorizontal: 1
+  speedVertical: -1
+  speedHorizontal: 1.5
   lifitime: 10
-  amplitud: 20
+  amplitud: 15
   valorpuntos: 10
-  tiempoDisparo: 0.8
+  tiempoDisparo: 1
   shotPrefab: {fileID: 5475788224592344365, guid: 38b1d89a3ac64004ab38c1ceaf786fe7, type: 3}
   shotPosition: {fileID: 5495048321737819922}
 --- !u!1 &4804245120199834975

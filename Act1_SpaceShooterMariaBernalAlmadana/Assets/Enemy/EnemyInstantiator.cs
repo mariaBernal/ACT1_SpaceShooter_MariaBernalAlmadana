@@ -28,8 +28,8 @@ public class EnemyInstantiator : MonoBehaviour
         {
             yield return new WaitForSeconds(spawnTime);
 
-            //aumentamos números de enemigos cada 10 segundos
-            int enemiesToSpawn = 1 + Mathf.FloorToInt(elapsedTime / 10);
+            //aumentamos números de enemigos cada 20 segundos
+            int enemiesToSpawn = 1 + Mathf.FloorToInt(elapsedTime / 30);
             //max de enemigos permitidos
             if (enemiesToSpawn > 5)
             {

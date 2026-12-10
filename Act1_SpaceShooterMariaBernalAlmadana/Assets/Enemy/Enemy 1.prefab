@@ -83,7 +83,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 41a3ede1cf451284c83e767761d00d55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy1
-  speed: -10
+  speed: -5
   lifitime: 10
   valorpuntos: 1
 --- !u!50 &3090753546689540048

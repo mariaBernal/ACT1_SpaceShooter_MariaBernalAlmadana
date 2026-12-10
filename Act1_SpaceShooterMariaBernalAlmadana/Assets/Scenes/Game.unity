@@ -447,9 +447,9 @@ MonoBehaviour:
   - {fileID: 165923316033520019, guid: 931facff2e792974f95480ce825f9ace, type: 3}
   topLeft: {fileID: 116554939}
   bottomRight: {fileID: 1734710029}
-  timeToInstantiateEnemy: 3
+  timeToInstantiateEnemy: 5
   timeMinToInstantiateEnemy: 0.5
-  difficultIncrement: 0.05
+  difficultIncrement: 0.01
 --- !u!4 &357033607
 Transform:
   m_ObjectHideFlags: 0
