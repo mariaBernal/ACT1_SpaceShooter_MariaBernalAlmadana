@@ -25,7 +25,7 @@ public class TwinBee : MonoBehaviour
     [SerializeField] GameObject laserBomb;
     [SerializeField] private TextMeshProUGUI textTimeBomb;
     float bombCooldown = 10f;
-    private int vida = 100;
+    private int vida = 5;
     private float nextBombTime = 0f;
 
     private void Awake()
@@ -134,6 +134,7 @@ public class TwinBee : MonoBehaviour
     bool mustShot = false;
     private void OnShot(InputAction.CallbackContext context)
     {
+        if (Time.timeScale == 0f) return; // Evita disparar cuando el juego esta en pausa
         mustShot = true;
     }
 

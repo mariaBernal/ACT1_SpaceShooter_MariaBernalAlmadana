@@ -21,7 +21,7 @@ public class MenuPause : MonoBehaviour
         buyShot3.interactable = false;
 
     }
-    private int pointsPrice = 1000;
+    private int pointsPrice = 200;
     // Update is called once per frame
     void Update()
     {

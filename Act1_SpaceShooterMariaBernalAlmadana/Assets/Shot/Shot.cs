@@ -24,8 +24,9 @@ public class Shot : MonoBehaviour
     void PowerUp()
     {
         int powerLevel = Mathf.FloorToInt(Time.timeSinceLevelLoad/ 60f); // Mejora o power up aplicado cada 60 segundos
-        float sizeMultiplier = 1.75f; // Multiplicar tamaño x1.75
-        float newSize = Mathf.Pow(sizeMultiplier, powerLevel);
+        float sizeMultiplier = 0.5f; // SUMAR tamaño x0.5
+        //float newSize = Mathf.Pow(sizeMultiplier, powerLevel);
+        float newSize = sizeMultiplier + powerLevel;
         transform.localScale = originalScale * newSize;
 
     }

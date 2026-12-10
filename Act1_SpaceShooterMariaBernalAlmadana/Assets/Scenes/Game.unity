@@ -818,7 +818,7 @@ MonoBehaviour:
   pauseMenu: {fileID: 525439812}
   buyShot3: {fileID: 1726837231}
   points: {fileID: 986807185}
-  player: {fileID: 2776807089526731644, guid: 00c344cbcf809e64c9f37bba856f0567, type: 3}
+  player: {fileID: 1731715857}
 --- !u!1 &558766901
 GameObject:
   m_ObjectHideFlags: 0
@@ -1322,7 +1322,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 2000 POINTS
+  m_text: 200 POINTS
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: dc36b3fdc14f47ebb36fd484a67e268a, type: 2}
   m_sharedMaterial: {fileID: 2140032, guid: dc36b3fdc14f47ebb36fd484a67e268a, type: 2}
@@ -2089,7 +2089,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 100
+  m_text: 5
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: dc36b3fdc14f47ebb36fd484a67e268a, type: 2}
   m_sharedMaterial: {fileID: 2140032, guid: dc36b3fdc14f47ebb36fd484a67e268a, type: 2}
@@ -2550,7 +2550,7 @@ AudioSource:
   m_PlayOnAwake: 1
   m_Volume: 0.1
   m_Pitch: 1
-  Loop: 0
+  Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
@@ -2879,9 +2879,9 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 2776807089526731644, guid: 00c344cbcf809e64c9f37bba856f0567, type: 3}
+      - m_Target: {fileID: 1731715855}
         m_TargetAssemblyTypeName: TwinBee, Assembly-CSharp
-        m_MethodName: BuyTripleShot
+        m_MethodName: 
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -2929,6 +2929,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1726837229}
   m_CullTransparentMesh: 1
+--- !u!1 &1731715855 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3631353395913868668, guid: 00c344cbcf809e64c9f37bba856f0567, type: 3}
+  m_PrefabInstance: {fileID: 6119992855350257457}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1731715857 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2776807089526731644, guid: 00c344cbcf809e64c9f37bba856f0567, type: 3}
+  m_PrefabInstance: {fileID: 6119992855350257457}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1731715855}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 297abed29251cf449881ca370c14979c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TwinBee
 --- !u!1 &1734710028
 GameObject:
   m_ObjectHideFlags: 0
