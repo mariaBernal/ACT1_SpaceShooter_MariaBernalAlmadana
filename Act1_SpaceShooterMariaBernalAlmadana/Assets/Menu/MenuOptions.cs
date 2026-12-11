@@ -15,7 +15,14 @@ public class MenuOptions : MonoBehaviour
     {
     
         Volumen.value = AudioListener.volume;
-        FullScreen.isOn = Screen.fullScreen;
+        if(Screen.fullScreen)
+        {
+            FullScreen.isOn = true;
+        }
+        else
+        {
+            FullScreen.isOn = false;//desmarcada
+        }
         
 
     }
