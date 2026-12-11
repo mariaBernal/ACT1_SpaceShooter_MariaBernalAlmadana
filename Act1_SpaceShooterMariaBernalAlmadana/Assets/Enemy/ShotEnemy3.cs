@@ -24,11 +24,11 @@ public class ShotEnemy3 : MonoBehaviour
     {
 
 
-        if (collision.CompareTag("ShotBomb")) //desaparecen el enemigo y el disparo, y se suman puntos.
+        if (collision.CompareTag("ShotBomb")) //desaparecen el enemigo y el disparo.
         {
             
             Destroy(gameObject);
-            //Destroy(collision.gameObject);//destruit el shotBomb que ha colisionado con el enemigo shot
+            
         }
 
     }

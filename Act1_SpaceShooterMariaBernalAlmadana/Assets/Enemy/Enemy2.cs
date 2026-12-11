@@ -27,8 +27,6 @@ public class Enemy2 : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        
-     
         if (collision.CompareTag("Shot")) //desaparecen el enemigo y el disparo, y se suman puntos.
         {
             enemyDestroyed?.Invoke(valorpuntos);//signo interrogacion es para saber que el valor no es nulo y suma puntos por destruirlo
